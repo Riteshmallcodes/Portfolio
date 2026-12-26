@@ -1,62 +1,87 @@
-export const skills = [
-  'HTML', 'CSS', 'JavaScript', 'React', 'React Native', 'Java', 'PHP',
-  'Node.js', 'MySQL', 'Supabase', 'Firebase', 'Vite', 'Vercel', 'Netlify',
-  'Git', 'AI Automation', 'Prompt Engineering',
+export const ROLES = ['Full-Stack Developer', 'AI Tool Builder', 'React Developer'];
+
+export const SKILLS = [
+  'HTML', 'CSS', 'JavaScript', 'React', 'React Native', 'Java', 'PHP', 'Node.js',
+  'MySQL', 'Supabase', 'Firebase', 'Vite', 'Vercel', 'Netlify', 'Cloudflare',
+  'Git', 'GitHub', 'VS Code', 'Canva',
 ];
 
-export const services = [
+export const SERVICES = [
   {
-    title: 'Websites & Landing Pages',
-    image: './images/service-websites.webp',
-    text: 'Fast, responsive websites for businesses and personal brands — clean design that works on every screen.',
+    title: 'Websites & Web Apps',
+    text: 'Fast, responsive websites and web apps for businesses — clean design, honest pricing, and hosting set up end to end.',
+    points: ['Business & portfolio sites', 'Admin dashboards', 'Domain, hosting & SEO basics'],
   },
   {
-    title: 'Web Apps & Tools',
-    image: './images/service-tools.webp',
-    text: 'Small, useful web tools and dashboards in React — calculators, form helpers, admin panels and more.',
+    title: 'Tools & Automation',
+    text: 'Small browser tools that remove daily friction — form helpers, calculators and scanners that run fully on the device.',
+    points: ['Exam-form utilities', 'Finance calculators', 'AI automation workflows'],
   },
   {
-    title: 'AI-Powered Features',
-    image: './images/service-ai.webp',
-    text: 'Chat assistants, automation and LLM integrations that save time and make products feel smart.',
+    title: 'AI Products',
+    text: 'Practical AI features people actually use — chat assistants, LLM API integration and prompt-driven tools.',
+    points: ['Conversational assistants', 'LLM API integration', 'Prompt engineering'],
   },
 ];
 
-export const projects = [
+export const PROJECTS = [
   {
     name: 'KeyShield',
-    image: './images/project-keyshield.webp',
-    animatedImage: './images/project-keyshield-anim.webp',
-    description: 'Scan your code, zip or whole folder for leaked API keys and secrets — fully in the browser, nothing is uploaded.',
-    tech: ['React', 'Vite', 'Security', 'CLI'],
+    tagline: 'API key leak scanner for vibe coders',
+    text: 'Paste code or drop a whole project zip — KeyShield finds leaked API keys and secrets in the browser, with severity, fix steps and a ready fix prompt. Nothing is uploaded.',
+    tech: ['React', 'Vite', 'Security'],
     live: 'https://riteshmallcodes.github.io/KeyShield/',
-    repo: 'https://github.com/Riteshmallcodes/KeyShield',
+    github: 'https://github.com/Riteshmallcodes/KeyShield',
+    accent: 'from-teal-500/90 via-emerald-600/80 to-slate-900',
   },
   {
     name: 'Exam-Photo-Resizer',
-    image: './images/project-exam.webp',
-    animatedImage: './images/project-exam-anim.webp',
-    description: 'Resize exam-form photo, signature, thumb impression and declaration to the exact KB and size SSC, RRB, IBPS, NEET and UPSC ask for.',
-    tech: ['React', 'Vite', 'Image Processing'],
+    tagline: 'Exam form photo & signature, exact KB',
+    text: 'Resize photo, signature, thumb impression and declaration to the exact KB and dimensions SSC, RRB, IBPS, SBI, NEET, JEE, CUET and UPSC ask for. Fully in-browser.',
+    tech: ['React', 'Vite', 'Canvas'],
     live: 'https://riteshmallcodes.github.io/Exam-Photo-Resizer/',
-    repo: 'https://github.com/Riteshmallcodes/Exam-Photo-Resizer',
+    github: 'https://github.com/Riteshmallcodes/Exam-Photo-Resizer',
+    accent: 'from-amber-500/90 via-orange-600/80 to-slate-900',
   },
   {
     name: 'EMI-Real-Cost-Calculator',
-    image: './images/project-emi.webp',
-    animatedImage: './images/project-emi-anim.webp',
-    description: 'Find the real cost of any EMI — total paid, total interest and the true interest rate, including no-cost EMI traps.',
+    tagline: 'The real cost behind “EMI only ₹999”',
+    text: 'Total paid, total interest and the true interest rate of any EMI — including no-cost EMI traps, processing fees and lost cash discounts.',
     tech: ['React', 'Vite', 'Finance'],
     live: 'https://riteshmallcodes.github.io/EMI-Real-Cost-Calculator/',
-    repo: 'https://github.com/Riteshmallcodes/EMI-Real-Cost-Calculator',
+    github: 'https://github.com/Riteshmallcodes/EMI-Real-Cost-Calculator',
+    accent: 'from-emerald-500/90 via-teal-700/80 to-slate-900',
   },
   {
-    name: 'Maya Conversational Agent',
-    image: './images/project-maya.webp',
-    animatedImage: './images/project-maya-anim.webp',
-    description: 'A voice-driven AI assistant with a 3D avatar — talk to Maya and she replies with voice, lip-sync and expressions.',
-    tech: ['React', 'Python', 'FastAPI', 'AI'],
+    name: 'Maya',
+    tagline: 'Conversational AI assistant',
+    text: 'A talking AI assistant with a 3D avatar, voice in and out, and a Python backend — built to explore how natural a browser assistant can feel.',
+    tech: ['React', 'Python', 'AI'],
     live: 'https://ai-girl-lilac.vercel.app',
-    repo: 'https://github.com/Riteshmallcodes/maya-conversational-agent',
+    github: 'https://github.com/Riteshmallcodes/maya-conversational-agent',
+    accent: 'from-violet-500/90 via-purple-700/80 to-slate-900',
+  },
+];
+
+export const JOURNEY = [
+  {
+    year: '2025',
+    title: 'Started building in public',
+    text: 'Joined GitHub and began shipping full-stack projects with Java, PHP and JavaScript — learning by building real things, not just tutorials.',
+  },
+  {
+    year: 'Ad Pocket',
+    title: 'Founder, client websites',
+    text: 'Started Ad Pocket and built websites and business tools for clients — library management, greeting-card platforms, PG operations and more.',
+  },
+  {
+    year: '2026',
+    title: 'Daily open-source tools',
+    text: 'Shipping one small, complete, useful tool at a time — KeyShield, Exam-Photo-Resizer and EMI-Real-Cost-Calculator are live and open source.',
+  },
+  {
+    year: 'Next',
+    title: 'MCA, then AI/ML engineering',
+    text: 'Preparing for CUET PG 2027 for MCA admission at a top university, with NIMCET as backup — then a career as an AI/ML engineer.',
   },
 ];
