@@ -32,7 +32,7 @@ export const PROJECTS = [
     tech: ['React', 'Vite', 'Security'],
     live: 'https://riteshmallcodes.github.io/KeyShield/',
     github: 'https://github.com/Riteshmallcodes/KeyShield',
-    accent: 'from-teal-500/90 via-emerald-600/80 to-slate-900',
+    accent: 'from-violet-600/90 via-purple-800/80 to-[#0a0620]',
   },
   {
     name: 'Exam-Photo-Resizer',
@@ -41,7 +41,7 @@ export const PROJECTS = [
     tech: ['React', 'Vite', 'Canvas'],
     live: 'https://riteshmallcodes.github.io/Exam-Photo-Resizer/',
     github: 'https://github.com/Riteshmallcodes/Exam-Photo-Resizer',
-    accent: 'from-amber-500/90 via-orange-600/80 to-slate-900',
+    accent: 'from-fuchsia-600/90 via-purple-800/80 to-[#0a0620]',
   },
   {
     name: 'EMI-Real-Cost-Calculator',
@@ -50,7 +50,7 @@ export const PROJECTS = [
     tech: ['React', 'Vite', 'Finance'],
     live: 'https://riteshmallcodes.github.io/EMI-Real-Cost-Calculator/',
     github: 'https://github.com/Riteshmallcodes/EMI-Real-Cost-Calculator',
-    accent: 'from-emerald-500/90 via-teal-700/80 to-slate-900',
+    accent: 'from-cyan-600/90 via-indigo-800/80 to-[#0a0620]',
   },
   {
     name: 'Maya',
@@ -59,7 +59,7 @@ export const PROJECTS = [
     tech: ['React', 'Python', 'AI'],
     live: 'https://ai-girl-lilac.vercel.app',
     github: 'https://github.com/Riteshmallcodes/maya-conversational-agent',
-    accent: 'from-violet-500/90 via-purple-700/80 to-slate-900',
+    accent: 'from-purple-500/90 via-violet-800/80 to-[#0a0620]',
   },
 ];
 
@@ -84,4 +84,13 @@ export const JOURNEY = [
     title: 'MCA, then AI/ML engineering',
     text: 'Preparing for CUET PG 2027 for MCA admission at a top university, with NIMCET as backup — then a career as an AI/ML engineer.',
   },
+];
+
+export const SKILL_GROUPS = [
+  { name: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'React', 'React Native', 'Vite'] },
+  { name: 'Backend', items: ['Java', 'PHP', 'Node.js', 'REST APIs', 'Authentication', 'Admin Dashboards'] },
+  { name: 'Database', items: ['MySQL', 'Supabase', 'Firebase'] },
+  { name: 'Deployment', items: ['Vercel', 'Netlify', 'Cloudflare', 'GitHub Pages', 'Domain & DNS'] },
+  { name: 'AI', items: ['AI Automation', 'Prompt Engineering', 'LLM API Integration', 'Google Colab'] },
+  { name: 'Tools & Business', items: ['Git', 'GitHub', 'VS Code', 'Canva', 'SEO Basics', 'Payment Gateway (UPI / Razorpay)'] },
 ];

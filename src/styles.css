@@ -7,12 +7,21 @@ html {
 }
 
 body {
-  background-color: #070b14;
+  background-color: #030014;
 }
 
 ::selection {
-  background: rgba(45, 212, 191, 0.35);
+  background: rgba(167, 139, 250, 0.4);
   color: #ffffff;
+}
+
+/* Glassmorphism card used across the space theme */
+.glass {
+  border: 1px solid rgba(167, 139, 250, 0.16);
+  background: linear-gradient(145deg, rgba(88, 60, 180, 0.14), rgba(13, 8, 40, 0.55));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
 /* Cursor-follow glow on cards (position fed from ProjectCard) */
@@ -26,7 +35,7 @@ body {
   border-radius: inherit;
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(45, 212, 191, 0.13),
+    rgba(192, 132, 252, 0.16),
     transparent 65%
   );
   opacity: 0;
@@ -38,36 +47,99 @@ body {
   opacity: 1;
 }
 
+/* Twinkling sparkles */
+.sparkle-dot {
+  position: absolute;
+  border-radius: 9999px;
+  background: #e9d5ff;
+  box-shadow: 0 0 8px 2px rgba(192, 132, 252, 0.75);
+  opacity: 0;
+  animation-name: twinkle;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0; transform: scale(0.6); }
+  50% { opacity: 0.95; transform: scale(1.25); }
+}
+
+/* Typewriter caret */
+.caret {
+  display: inline-block;
+  width: 3px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -0.12em;
+  background: #c084fc;
+  box-shadow: 0 0 10px rgba(192, 132, 252, 0.9);
+  animation: blink 0.9s steps(1) infinite;
+}
+@keyframes blink {
+  0%, 55% { opacity: 1; }
+  56%, 100% { opacity: 0; }
+}
+
 /* Skills marquee */
 @keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
 .marquee-track {
-  animation: marquee 36s linear infinite;
+  animation: marquee 38s linear infinite;
+}
+.marquee-reverse {
+  animation-direction: reverse;
 }
 .marquee:hover .marquee-track {
   animation-play-state: paused;
 }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .marquee-track { animation: none; }
-  .glow-card { transition: none; }
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
 }
 
-/* Hero entrance (CSS so text is never stuck hidden if JS animation stalls) */
-@keyframes hero-rise {
-  from { opacity: 0; transform: translateY(26px); }
-  to { opacity: 1; transform: translateY(0); }
+/* Orbital rings on project banners */
+.orbit-ring {
+  position: absolute;
+  right: -70px;
+  top: 50%;
+  width: 230px;
+  height: 230px;
+  transform: translateY(-50%) rotate(-18deg) scaleY(0.42);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 9999px;
+  pointer-events: none;
 }
-.hero-in {
-  animation: hero-rise 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+.orbit-ring-2 {
+  right: -40px;
+  width: 170px;
+  height: 170px;
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-50%) rotate(-18deg) scaleY(0.42);
 }
-.hero-in:nth-child(2) { animation-delay: 0.1s; }
-.hero-in:nth-child(3) { animation-delay: 0.2s; }
-.hero-in:nth-child(4) { animation-delay: 0.3s; }
-.hero-in:nth-child(5) { animation-delay: 0.42s; }
+
+/* Slim purple scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #030014;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#7c3aed, #c026d3);
+  border-radius: 8px;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .hero-in { animation: none; }
+  html {
+    scroll-behavior: auto;
+  }
+  .marquee-track,
+  .sparkle-dot,
+  .caret {
+    animation: none;
+  }
+  .sparkle-dot {
+    opacity: 0.5;
+  }
 }
